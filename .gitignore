@@ -1,0 +1,4 @@
+node_modules/
+assets/sprites/
+*.log
+.DS_Store

@@ -1,0 +1,17 @@
+{
+  "name": "desktop-corgi",
+  "version": "1.0.0",
+  "description": "Настольный питомец-корги в духе Desktop Goose. Спрайты сгенерированы Higgsfield (Nano Banana Pro + background remover).",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "node scripts/fetch-assets.js",
+    "fetch-assets": "node scripts/fetch-assets.js --force",
+    "demo": "node scripts/serve-demo.js"
+  },
+  "keywords": ["desktop-pet", "corgi", "electron", "desktop-goose", "higgsfield"],
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.2.0"
+  }
+}
